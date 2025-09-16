@@ -53,10 +53,10 @@ $films = film($conn);
                 <option value="now_playing">Now Playing</option>
             </select><br><br>
 
-            <label for="genre">Genre</label>
+            <label for="genre">Genre</label><br>
             <?php foreach ($genres as $g): ?>
                 <input type="checkbox" name="genre[]" value="<?= $g['id_genre'] ?>"> <?= $g['nama_genre'] ?> <br>
-            <?php endforeach; ?>
+            <?php endforeach; ?><br>
 
             <!-- <label for="genre">Genre</label><br>
             <select name="genre[]" id="genre" multiple required>

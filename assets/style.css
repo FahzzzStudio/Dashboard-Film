@@ -1,3 +1,11 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0B1A2D; /* warna gelap (background) */
+    color: #A9B7C6; /* teks abu terang */
+}
+
 .main-content {
     margin-left: 250px;
     padding: 20px;
@@ -5,9 +13,9 @@
 
 /* ===== Sidebar ===== */
 .sidebar {
-    background-color: #1B263B; /* warna gelap (sidebar) */
-    width: 220px;
-    min-height: 100vh;
+    background-color: #22304a; /* warna gelap (sidebar) */
+    width: 300px;
+    min-height: 10vh;
     position: fixed;
     top: 0;
     left: 0;
@@ -30,7 +38,7 @@
 }
 
 /* Menu list */
-    .sidebar-menu {
+.sidebar-menu {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -51,7 +59,7 @@
 }
 
 .sidebar-menu a:hover {
-    background-color: #1B263B; /* highlight */
+    background-color: #0B1A2D; /* highlight */
     color: #FFFFFF;
 }
 
@@ -65,3 +73,4 @@
     border-top: 1px solid #243447;
 }
 
+/* === Home === */
